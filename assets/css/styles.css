@@ -458,6 +458,9 @@ figure.photo { margin: 0; }
 .pull p:last-child { margin: 0; }
 .pull strong { color: var(--navy); }
 .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+/* Board: rows stay centered however many members there are */
+.team-grid.board { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 36px; }
+.board .person { width: calc((100% - 60px) / 4); }
 .person { text-align: center; }
 .person .photo { aspect-ratio: 4 / 5; border-radius: 22px; margin-bottom: 16px; }
 .person:nth-child(4n+2) .photo { background: linear-gradient(140deg, #e04a98, var(--pink-dark)); }
@@ -814,6 +817,7 @@ figure.photo { margin: 0; }
   .give .photo { min-height: 320px; }
   .values-grid { grid-template-columns: 1fr 1fr; }
   .team-grid { grid-template-columns: 1fr 1fr; }
+  .board .person { width: calc((100% - 20px) / 2); }
   .steps { grid-template-columns: 1fr; gap: 40px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
@@ -845,6 +849,7 @@ figure.photo { margin: 0; }
 
 @media (max-width: 420px) {
   .team-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .board .person { width: calc((100% - 14px) / 2); }
   .focus-tiles { grid-template-columns: 1fr; }
 }
 
