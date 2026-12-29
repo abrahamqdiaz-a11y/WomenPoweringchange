@@ -13,6 +13,7 @@ terra-tominelli.html    Board member bio + résumé (copy it for each new board 
 christa-lamb.html       Board member bio + résumé
 monica-young.html       Board member bio + résumé
 shannon-ling.html       Board member bio
+lorraine-serie.html     Board member bio + résumé
 404.html                "Page not found" page
 assets/css/styles.css   All styling (brand colors are CSS variables at the top)
 assets/js/main.js       Link settings + mobile menu
